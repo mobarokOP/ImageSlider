@@ -3,12 +3,19 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
     tools:context="com.sample.MainActivity">
 
 
-    <com.pdfviewer.PDFView
+    <com.mobarokOP.ImageSlider
+        android:id="@+id/imageSlider"
+        android:layout_height="300dp"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:id="@+id/pdfView"/>
+        app:autoSlide="true"
+        app:slideDelay="2000"
+        app:itemScaleType="FIT_XY"
+        app:itemMargin="20dp"
+        app:itemPadding="50dp" />
 
 </LinearLayout>
